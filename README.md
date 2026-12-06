@@ -1,9 +1,13 @@
 # Cross-Cloud AI Agent Identity & Constrained Delegation (OBO)
 
+[![Portfolio Hub](https://img.shields.io/badge/Portfolio-0trust.dev-blue.svg)](https://github.com/c2pig/0trust.dev)
+[![Upstream Reference](https://img.shields.io/badge/Role-Upstream%20Reference%20(Lab%202)-64748b.svg)](https://github.com/c2pig/0trust-lab-agentic-transaction)
 [![Zero Trust Architecture](https://img.shields.io/badge/Architecture-Zero--Trust-blue.svg)](#security-invariants)
 [![Delegation Flow](https://img.shields.io/badge/Delegation-On--Behalf--Of%20(OBO)-brightgreen.svg)](#architecture--token-exchange-flow)
 [![Multi-Cloud](https://img.shields.io/badge/Clouds-GCP%20%2B%20AWS-orange.svg)](#architecture--token-exchange-flow)
 [![Traceability](https://img.shields.io/badge/Tracing-CloudTrace%20%2B%20CloudWatch-purple.svg)](#observability--non-repudiation)
+
+> **Upstream Reference Repository (Pillar 1):** Reference cross-cloud OBO identity and ID-JAG implementation for [**0trust.dev Lab 2 (`agentic-transaction`)**](https://lab.0trust.dev/agentic-transaction). The standalone interactive lab UI and Cloud Run runtime live in [`c2pig/0trust-lab-agentic-transaction`](https://github.com/c2pig/0trust-lab-agentic-transaction).
 
 An enterprise-grade proof of concept demonstrating **cross-cloud identity federation, On-Behalf-Of (OBO) constrained delegation, and distributed audit traceability** between **Google Cloud Platform (Vertex AI Agent Engine)** and **Amazon Web Services (AWS AgentCore Gateway & Lambda)**.
 
